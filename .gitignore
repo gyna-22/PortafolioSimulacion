@@ -1,3 +1,11 @@
 env/
 **/__pycache__/
 *.class
+
+# Ignorar entorno virtual dentro de python_mvc
+APE5/python_mvc/env/
+env/
+
+# Ignorar binarios/compilados de Java
+*.class
+__pycache__/

@@ -9,3 +9,9 @@ env/
 # Ignorar binarios/compilados de Java
 *.class
 __pycache__/
+
+# Ignorar entornos virtuales e IDE
+.venv/
+venv/
+.idea/
+*.pyc

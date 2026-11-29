@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Java
+*.class
+out/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

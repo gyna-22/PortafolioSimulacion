@@ -1,0 +1,212 @@
+{
+  "corrida": {
+    "n_por_distribucion": 10000,
+    "semilla": 42,
+    "metodo": "acceptance_rejection",
+    "ddof": 1
+  },
+  "entorno": {
+    "sistema": "Linux",
+    "arquitectura": "x86_64",
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2",
+    "streamlit": "1.68.0"
+  },
+  "distribuciones": [
+    {
+      "distribucion": "uniform",
+      "parametros": {
+        "a": 0.0,
+        "b": 10.0
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<f8",
+      "sha256_muestras": "4f7bc0cffabe00ae5786272dca614c898072805da6833cef555f46e35fe439cf",
+      "propuestas": 10000,
+      "aceptadas": 10000,
+      "rechazadas": 0,
+      "envolvente": "Uniforme en el intervalo",
+      "M": 1.0,
+      "tasa_experimental": 1.0,
+      "tasa_teorica": 1.0,
+      "referencia_academica": 0.5
+    },
+    {
+      "distribucion": "beta",
+      "parametros": {
+        "alpha": 2.0,
+        "beta": 5.0
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<f8",
+      "sha256_muestras": "8302a83574f2ee439bd1703ed3efe6b3dcc45e0f902eb5b4cb05cd17eb6dfc69",
+      "propuestas": 24595,
+      "aceptadas": 10000,
+      "rechazadas": 14595,
+      "envolvente": "Uniforme unitaria",
+      "M": 2.4576000000000002,
+      "tasa_experimental": 0.4065867046147591,
+      "tasa_teorica": 0.40690104166666663,
+      "referencia_academica": 0.5
+    },
+    {
+      "distribucion": "erlang",
+      "parametros": {
+        "k": 3,
+        "lam": 0.5
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<f8",
+      "sha256_muestras": "e9dd3e217f4a181c716a8ee2bde3a0e2af54e7249aca94fd13af2237ce1d08f7",
+      "propuestas": 18158,
+      "aceptadas": 10000,
+      "rechazadas": 8158,
+      "envolvente": "Exponencial con la media de Erlang",
+      "M": 1.827026323694272,
+      "tasa_experimental": 0.550721445093072,
+      "tasa_teorica": 0.5473374888096776,
+      "referencia_academica": 0.5
+    },
+    {
+      "distribucion": "triangular",
+      "parametros": {
+        "a": 0.0,
+        "c": 3.0,
+        "b": 10.0
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<f8",
+      "sha256_muestras": "c57cc65ed44fa3d5ee6ad916023ba2cc768cdc20e5736c6a669a0980c13309fa",
+      "propuestas": 20280,
+      "aceptadas": 10000,
+      "rechazadas": 10280,
+      "envolvente": "Uniforme en el intervalo",
+      "M": 2.0,
+      "tasa_experimental": 0.4930966469428008,
+      "tasa_teorica": 0.5,
+      "referencia_academica": 0.5
+    },
+    {
+      "distribucion": "exponential",
+      "parametros": {
+        "lam": 0.5
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<f8",
+      "sha256_muestras": "9b79e2e8edc8721a0ca89763357c8d158747abf41c409a31d748d92301d602c5",
+      "propuestas": 19958,
+      "aceptadas": 10000,
+      "rechazadas": 9958,
+      "envolvente": "Exponencial a la mitad de la tasa",
+      "M": 2.0,
+      "tasa_experimental": 0.5010522096402446,
+      "tasa_teorica": 0.5,
+      "referencia_academica": 0.5
+    },
+    {
+      "distribucion": "gamma",
+      "parametros": {
+        "k": 2.5,
+        "theta": 2.0
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<f8",
+      "sha256_muestras": "c1f944849b5f455b8fa3bee98c8d8d22e1a7e8de212b9d37c071d60cce803441",
+      "propuestas": 16719,
+      "aceptadas": 10000,
+      "rechazadas": 6719,
+      "envolvente": "Exponencial con la media de Gamma",
+      "M": 1.6587162490076812,
+      "tasa_experimental": 0.5981218972426581,
+      "tasa_teorica": 0.6028758689729151,
+      "referencia_academica": 0.5
+    },
+    {
+      "distribucion": "poisson",
+      "parametros": {
+        "lam": 4.0
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<i8",
+      "sha256_muestras": "3ddd2dc88a49c418b8bad8effdf2c906b4ad8d432123ead0dbc78fe444ea8547",
+      "propuestas": 23965,
+      "aceptadas": 10000,
+      "rechazadas": 13965,
+      "envolvente": "Geométrica en enteros no negativos",
+      "M": 2.384848813637263,
+      "tasa_experimental": 0.4172751929897768,
+      "tasa_teorica": 0.41931379225454773,
+      "referencia_academica": 0.5
+    },
+    {
+      "distribucion": "johnson",
+      "parametros": {
+        "gamma": -1.0,
+        "delta": 1.5,
+        "xi": 0.0,
+        "lam": 1.0
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<f8",
+      "sha256_muestras": "e4718c2173c6097f6fd80211133b85ec220b8c99c081a2d8a83796d95ec89825",
+      "propuestas": 28987,
+      "aceptadas": 10000,
+      "rechazadas": 18987,
+      "envolvente": "Cauchy con la ubicación y escala objetivo",
+      "M": 2.8891452414097065,
+      "tasa_experimental": 0.34498223341497913,
+      "tasa_teorica": 0.3461231320831998,
+      "referencia_academica": 0.5
+    },
+    {
+      "distribucion": "normal",
+      "parametros": {
+        "mu": 50.0,
+        "sigma": 10.0
+      },
+      "muestras": 10000,
+      "dtype_para_huella": "<f8",
+      "sha256_muestras": "20cc8bfc1e6152d7bcb363aa8df6a0ffe56f911b1534d8a8e31fd0ec828af894",
+      "propuestas": 13089,
+      "aceptadas": 10000,
+      "rechazadas": 3089,
+      "envolvente": "Laplace con la misma ubicación y escala",
+      "M": 1.315489246958914,
+      "tasa_experimental": 0.7640003056001222,
+      "tasa_teorica": 0.7601734505331403,
+      "referencia_academica": 0.5
+    }
+  ],
+  "convergencia": {
+    "distribucion": "normal",
+    "parametros": {
+      "mu": 50.0,
+      "sigma": 10.0
+    },
+    "tamanos": [
+      100,
+      500,
+      1000,
+      5000,
+      10000,
+      50000,
+      100000
+    ],
+    "repeticiones_por_tamano": 20,
+    "semilla": 42,
+    "metodo": "acceptance_rejection",
+    "pendiente_log_log_error_media": -0.5226395519202642
+  },
+  "mediciones_locales": {
+    "individual_con_png_y_csv_segundos": 0.6175439219987311,
+    "nueve_con_png_y_csv_segundos": 3.9501116270002967,
+    "pico_proceso_tras_corrida_y_convergencia_MiB": 231.25,
+    "poisson_millon_segundos": 0.4843711820030876,
+    "poisson_millon_propuestas": 2382839,
+    "poisson_millon_bytes_muestras": 8000000,
+    "pico_proceso_tras_poisson_millon_MiB": 249.5
+  }
+}
